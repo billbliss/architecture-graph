@@ -8,7 +8,7 @@
     {
       "name": "architecture-graph",
       "source": "./",
-      "description": "Create and maintain an architecture graph: the responsibilities, ownership, shared rules, boundaries, and open decisions behind a codebase."
+      "description": "Protocol for creating and maintaining a project's living Architecture Graph skill: responsibilities, ownership, shared rules, boundaries, and open decisions."
     }
   ]
 }

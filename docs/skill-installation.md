@@ -1,6 +1,8 @@
 # Use AG with a coding agent
 
-AG’s practical adoption model relies on a coding agent to keep the graph meaningful throughout development. People direct the architecture and review changes; the agent makes retrieval and record maintenance part of the normal coding workflow. The companion skill gives a coding agent a repeatable way to read your design, preserve open questions, and update the graph as the software changes. It helps a future coding session start with the decisions you have already made.
+AG’s practical adoption model relies on a coding agent to keep the graph meaningful throughout development. People direct the architecture and review changes; the agent makes retrieval and record maintenance part of the normal coding workflow.
+
+There are two different “skills” here, and keeping them distinct matters. The **bundled protocol skill** is the same reusable method in every project: how to read the design, preserve open questions, retrieve context, and update the graph. Your **project graph** is the living, codebase-specific skill that method creates and maintains: what this system means, who owns each responsibility, which contracts and rules must stay true, and how to change it safely. Unlike a static `SKILL.md`, the graph is structured and queryable, so `ag context` can return the slice relevant to a change rather than asking the agent to load the whole record.
 
 The skill is a folder of instructions, included in the toolkit package. It is not a separate executable, hosted service, or Visual Studio extension. The toolkit does the mechanical checks; the agent does the reading and modeling with your review.
 
@@ -72,4 +74,4 @@ Give future sessions a short reminder in the project's instructions file—`CLAU
 
 The same wording works in either file. If your project uses both agents, keep the reminder in both.
 
-The skill supplies the reusable method. The project owns its decisions, graph, and this short reminder. You do not need to copy this toolkit's own history or its hello-world graph into your application.
+The bundled skill supplies the reusable protocol. The project owns its decisions, its living graph, and this short reminder. You do not need to copy this toolkit's own history or its hello-world graph into your application.

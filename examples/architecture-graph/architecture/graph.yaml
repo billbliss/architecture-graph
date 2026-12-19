@@ -559,9 +559,11 @@ nodes:
   - id: artifact:bundled-skill
     kind: artifact
     name: Shared modeling and maintenance instructions
-    description: One shipped skill teaches agents to read actual requirements, model intent and
+    description: One shipped protocol skill teaches agents to create and maintain a project's
+      living, codebase-specific graph skill; it teaches them to read actual requirements, model intent and
       uncertainty, retrieve context before changes, maintain implementation references, and
-      validate/generate/check. Project-installed copies can diverge and require deliberate refresh.
+      validate/generate/check. Project-installed protocol copies can diverge and require
+      deliberate refresh.
     status: implemented
     module: module:delivery
     references:

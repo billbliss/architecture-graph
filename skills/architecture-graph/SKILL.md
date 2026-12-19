@@ -1,13 +1,13 @@
 ---
 name: architecture-graph
-description: Create a useful architecture graph from requirements and design documents, or keep an existing graph current as responsibilities, ownership, shared rules, and boundaries change.
+description: Create a project's living Architecture Graph skill from requirements and design documents, or keep that codebase-specific skill current as responsibilities, ownership, shared rules, and boundaries change.
 metadata:
   version: "0.4.1"
 ---
 
-# Help a project remember its design
+# Maintain a project's living skill
 
-Use AG to make important design decisions easier to find before a change. The result should help someone understand what a part of the system is responsible for, which rules it must preserve, and what is still undecided. A graph that merely passes validation is not enough.
+This file is the reusable protocol. The project's graph is its living, codebase-specific skill: structured instructions for understanding this system and changing it safely. Use AG to make important design decisions easier to find before a change. The result should help someone understand what a part of the system is responsible for, which rules it must preserve, and what is still undecided. A graph that merely passes validation is not enough.
 
 Use the project's installed `@billbliss/architecture-graph` **0.4.1**, with graph/config format **1**. Check `./node_modules/.bin/ag --version` from the project root. If it is missing, follow the project's installation instructions; do not fetch an unrelated registry package. Below, `ag` means that local executable or the project's equivalent npm script. Visual Studio is not required.
 

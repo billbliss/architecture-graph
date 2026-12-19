@@ -3,7 +3,7 @@
   "name": "architecture-graph",
   "displayName": "Architecture Graph",
   "version": "0.4.1",
-  "description": "Create and maintain an architecture graph: the responsibilities, ownership, shared rules, boundaries, and open decisions behind a codebase.",
+  "description": "Protocol for creating and maintaining a project's living Architecture Graph skill: responsibilities, ownership, shared rules, boundaries, and open decisions.",
   "author": {
     "name": "Bill Bliss",
     "url": "https://github.com/billbliss"
@@ -11,5 +11,5 @@
   "homepage": "https://github.com/billbliss/architecture-graph",
   "repository": "https://github.com/billbliss/architecture-graph",
   "license": "MIT",
-  "keywords": ["architecture", "design", "documentation", "context"]
+  "keywords": ["architecture", "design", "documentation", "context", "skills", "coding-agents"]
 }
