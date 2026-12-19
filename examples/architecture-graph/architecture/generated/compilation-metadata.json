@@ -2,9 +2,9 @@
   "artifactVersion": "2",
   "toolVersion": "0.4.1",
   "graphId": "graph:architecture-graph",
-  "declarationDigest": "5789bac84ddd1bacd263b2c89e091a8a0061af923ec7153190f9bf9377fbe4a7",
+  "declarationDigest": "8b733c0b91cd79e5d082abd58b4b31b48a2b432004ee9a3c798116141aea816c",
   "checksums": {
-    "graph-index.json": "8b0f45e1aa0b72b91ad3f5693d238e4b52fa3f21c71ede545eb81bce49841a16",
+    "graph-index.json": "44606a6ece67a47856618f9031f7dcb39d97b9baceaef05640685d7fc7c778f2",
     "source-context-index.json": "8abfe6aa52a107b9818209f0c1ee55f4721ae3821e0be099e8a8154464e9284d",
     "neighborhood-index.json": "c6eb86c68e14f3c9d90893fd7e778cf7312c39f3287d24df24d83b98cdebd5f9",
     "module-ownership-map.json": "80f10cf81482bcab7ab6abcc27f42e9a46f8eb001f52d4e662ff7d825554a259",

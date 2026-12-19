@@ -1,6 +1,6 @@
 # Add AG to your project
 
-The goal is to give your project a shared record of its important design decisions. The intended workflow uses a coding agent to retrieve and maintain that record, with you directing and reviewing the work. Installing a tool is only the first part. The useful result is a small graph that you and your coding agent can consult before making changes.
+The goal is to give your project a living skill: a shared, evolving record of its important design decisions that a coding agent can consult before a change and maintain alongside the code. Installing a tool is only the first part. The useful result is a small graph that captures what this codebase means, who owns what, which rules must stay true, and what remains undecided.
 
 AG works with any programming language. Running its commands requires Node.js 22 or later and npm, even when your application uses another language. For a project without Node tooling, this adds a development toolchain and npm dependency files; it does not change the application’s runtime. Read [language support and toolchain impact](languages-and-toolchain.md) before deciding whether that overhead fits your project.
 
@@ -9,8 +9,8 @@ AG has three pieces:
 | Piece | What it does | Where it lives |
 | --- | --- | --- |
 | Toolkit | Provides commands to read the graph, check it, and generate guidance | Installed in your project's `node_modules` |
-| Coding-agent skill | Gives Claude Code or Codex a method for creating and maintaining the graph | Installed into your project's `.claude/skills` or `.agents/skills` |
-| Your graph | Records your project's responsibilities, rules, relationships, and open decisions | Usually `architecture/graph.yaml` in your repository |
+| Bundled protocol skill | Gives Claude Code or Codex a reusable method for creating and maintaining the graph | Installed into your project's `.claude/skills` or `.agents/skills` |
+| Your graph | Your project's living skill: its responsibilities, rules, relationships, and open decisions in structured, queryable form | Usually `architecture/graph.yaml` in your repository |
 
 Plan to use Claude Code or Codex for ongoing maintenance. Manual commands remain useful for inspection, troubleshooting and CI; maintaining the graph entirely by hand requires sustained extra discipline. Adding the skill does not automatically create a graph or change your application.
 
@@ -31,7 +31,7 @@ For a local build, use [tarball installation](github-packaging.md). npm installs
 
 ## 3. Bootstrap the graph with your coding agent
 
-Install the bundled skill where your agent reads project skills:
+Install the bundled protocol skill where your agent reads project skills:
 
 ```sh
 ./node_modules/.bin/ag skill install --agent claude
@@ -43,7 +43,7 @@ Open this project in your agent, then ask:
 
 > Use the architecture-graph skill to read our requirements and design documents and create a small initial architecture graph. Explain the responsibilities and boundaries you found. Keep proposals and unanswered questions explicit. Add a short instruction to our project instructions file so future architectural changes consult and maintain the graph.
 
-Point the agent to the documents that matter. Review the result together: does it capture the decisions you want the next developer to understand? This is what **bootstrapping** means here—building the first useful design record from the material you already have. The skill guides the agent; the command-line toolkit does not extract architecture from documents on its own.
+Point the agent to the documents that matter. Review the result together: does it capture the decisions you want the next developer to understand? This is what **bootstrapping** means here—building the first useful version of your project's living skill from the material you already have. The bundled protocol guides the agent; the command-line toolkit does not extract architecture from documents on its own.
 
 See [using AG with a coding agent](skill-installation.md) for follow-up prompts and the project instruction.
 

@@ -1,7 +1,7 @@
 {
   "name": "@billbliss/architecture-graph",
   "version": "0.4.1",
-  "description": "Portable architectural declarations, context, and derived guidance",
+  "description": "A living, codebase-specific skill for coding agents: architectural declarations, context, and checks",
   "type": "module",
   "engines": {
     "node": ">=22"

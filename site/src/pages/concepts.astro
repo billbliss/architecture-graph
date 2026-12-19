@@ -45,7 +45,7 @@ const [structure, relations, status, modules] = await Promise.all([
 ]);
 ---
 
-<Base title="Concepts" section="/concepts/" description="What an Architecture Graph models: responsibilities, authority, contracts, rules and open decisions, and why that helps coding agents.">
+<Base title="Concepts" section="/concepts/" description="What an Architecture Graph models: the responsibilities, authority, contracts, rules and open decisions that make it a living skill for a codebase.">
   <div class="container prose">
     <h1>What the graph models</h1>
     <p class="lede">A traditional architecture model says what contains what. An Architecture Graph says what the parts mean to each other: who owns a responsibility, which part is authoritative for a shared meaning, which contracts hold at a boundary, and what must not be silently changed.</p>
@@ -98,8 +98,9 @@ const [structure, relations, status, modules] = await Promise.all([
     <p><strong>Contract sidecars</strong> show the data crossing a boundary: a contract can reference a JSON Schema and example payloads, and validation checks that the examples match the schema. That shows the files agree with each other, not that the code sends that data.{!SIDECARS_RELEASED && ' Sidecars arrive in the next release.'}</p>
     <Fragment set:html={modules} />
 
-    <h2 id="agents">Why this helps agents</h2>
-    <p>A coding agent starts each session without the history behind the code. Without a blueprint, it re-derives intent from whatever files it happens to read, and an assumption that looks reasonable locally can break a guarantee another part relies on. The graph gives it a compact, authoritative starting point: <code>ag context</code> returns the owners, consumers, rules and open questions around the code it is about to change, within a fixed size limit. After the change, the agent updates the graph, so the next session starts from the current design instead of rediscovering it.</p>
+    <h2 id="agents">A skill that evolves with the codebase</h2>
+    <p>A coding agent starts each session without the history behind the code. Without a codebase-specific skill, it re-derives intent from whatever files it happens to read, and an assumption that looks reasonable locally can break a guarantee another part relies on.</p>
+    <p>The bundled Architecture Graph skill is the reusable protocol: how to consult and maintain the graph. The graph itself is the living skill content for one project. Because that content is structured rather than a static prose file, <code>ag context</code> can return only the owners, consumers, rules and open questions around the code about to change, within a fixed size limit. After the change, the agent updates the graph, so the next session starts from the current design instead of rediscovering it.</p>
     <p><a class="button primary" href="/docs/getting-started/">Get started</a></p>
   </div>
 </Base>

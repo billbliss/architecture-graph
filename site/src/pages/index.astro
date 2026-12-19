@@ -16,12 +16,12 @@ const install = await highlight(
 );
 ---
 
-<Base title="Architecture Graph" description="The living blueprint for your codebase: responsibilities, contracts and the rules that must stay true, compact enough for a coding agent to read before every change.">
+<Base title="Architecture Graph" description="A living skill for your codebase: responsibilities, contracts and the rules that must stay true, structured so a coding agent can retrieve the relevant slice before every change.">
   <section class="hero">
     <div class="container hero-grid">
       <div class="pitch">
-        <h1>The living blueprint for your codebase.</h1>
-        <p class="lede">Code shows an agent what the system does. Architecture Graph shows what it's meant to be: who owns what, which contracts hold, what must stay true. Compact enough to read before every change, and updated with every change.</p>
+        <h1>A living skill for your codebase.</h1>
+        <p class="lede">Code shows an agent what the system does. Architecture Graph records what it's meant to be—who owns what, which contracts hold, what must stay true—as structured, queryable instructions for understanding and changing this codebase. The agent retrieves the relevant slice before a change and updates the graph with the change.</p>
         <p class="ctas">
           <a class="button primary" href="/docs/getting-started/">Get started</a>
           <a class="button" href="/view/?example=task-manager">Explore an example</a>
@@ -34,7 +34,7 @@ const install = await highlight(
   <section class="band">
     <div class="container"><div class="prose">
       <h2>Architecture, not archaeology</h2>
-      <p>Without a blueprint, every session digs intent back out of the code. A coding agent can read what a function does, but not why it lives where it does or what the rest of the system relies on it to keep doing. The questions that get lost are the ones that matter most before a change:</p>
+      <p>Without a living skill for the codebase, every session digs intent back out of the code. A coding agent can read what a function does, but not why it lives where it does or what the rest of the system relies on it to keep doing. The questions that get lost are the ones that matter most before a change:</p>
       <ul class="questions">
         <li><strong>Who owns this responsibility?</strong> So the change lands in the part that is meant to make it.</li>
         <li><strong>Which part decides what this value means?</strong> So a shared meaning has one authority instead of several quiet copies.</li>
@@ -50,16 +50,16 @@ const install = await highlight(
       <h2>How it works</h2>
       <ol class="steps">
         <li class="card">
-          <h3>Record</h3>
-          <p>Your coding agent, guided by the bundled skill, writes a small graph from your requirements and code: components, the responsibilities they own, the contracts between them, the rules that hold, and the questions still open.</p>
+          <h3>Build the living skill</h3>
+          <p>Your coding agent, guided by the bundled protocol skill, writes a small graph from your requirements and code: components, the responsibilities they own, the contracts between them, the rules that hold, and the questions still open.</p>
         </li>
         <li class="card">
-          <h3>Retrieve before a change</h3>
-          <p>Before editing, the agent runs <code>ag context</code> for the file, module or contract it is about to touch, and gets the owners, consumers, guarantees and open decisions around it in a bounded answer.</p>
+          <h3>Retrieve the relevant slice</h3>
+          <p>Before editing, the agent runs <code>ag context</code> for the file, module or contract it is about to touch, and gets the owners, consumers, guarantees and open decisions around it in a bounded answer—not one static instruction file for the whole system.</p>
         </li>
         <li class="card">
-          <h3>Keep it current</h3>
-          <p>After the change, the agent updates the graph alongside the code. <code>ag validate</code> checks the records and <code>ag check</code> confirms the generated guidance is up to date.</p>
+          <h3>Keep it evolving</h3>
+          <p>After the change, the agent updates the graph alongside the code, so the skill future sessions inherit describes the system as it now is. <code>ag validate</code> checks the records and <code>ag check</code> confirms the generated guidance is up to date.</p>
         </li>
       </ol>
     </div>
@@ -108,7 +108,7 @@ const install = await highlight(
         ))}
       </ul>
       <div class="start prose">
-        <p>Add AG to a project with Node.js 22 or later, whatever language the project is written in, then install the skill for your coding agent:</p>
+        <p>Add AG to a project with Node.js 22 or later, whatever language the project is written in, then install the bundled protocol skill for your coding agent:</p>
         <Fragment set:html={install} />
         <p><a href="/docs/getting-started/">Read the full guide</a> for bootstrapping the first graph with your agent.</p>
       </div>
